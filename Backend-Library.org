@@ -1,0 +1,2 @@
+*** Container
+Basic structure to hold analysis info.
