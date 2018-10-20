@@ -10,15 +10,5 @@ Map2Check has the following features:
 - Witness generation
 - Test-case generation
 
-* Property Analysis
-To check these properties, Map2Check transforms and injects into custom functions based on current verification mode:
-
-** Memory Analysis
-** Overflow
-** Reachability
-** Assert
-
 * Project Architecture
-** Backend-Library
-** Backend-Pass
-** Frontend
+Map2Check works by using LLVM pass to instrument bytecode (Backend-Pass), then implements those functions on Backend-Library, finally the frontend works by processing generated files
